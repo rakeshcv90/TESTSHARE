@@ -1,0 +1,6 @@
+{
+  "name": "ShareFlow",
+  "description": "High-speed peer-to-peer file transfer and sharing application with QR connect, categorized media explorer, and local transfer engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
